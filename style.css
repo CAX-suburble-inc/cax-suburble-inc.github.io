@@ -17,3 +17,5 @@ a { color:var(--text); text-underline-offset:.2em; text-decoration-color:var(--a
 .muted, footer { color:var(--muted); font-size:.92rem; }
 footer { border-top:1px solid var(--line); margin-top:3rem; padding-top:1rem; padding-bottom:2rem; }
 :focus-visible { outline:2px solid var(--text); outline-offset:2px; }
+table { border-collapse:collapse; margin:1rem 0; width:100%; } th, td { border:1px solid var(--line); padding:.45rem .7rem; text-align:left; vertical-align:top; } th { background:var(--card); }
+h3 { font-size:1.05rem; margin:1.5rem 0 .2rem; }
